@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<package>
+  <name>csfm_msgs</name>
+  <version>0.0.0</version>
+  <description>The messages used by csfm</description>
+
+  <maintainer email="huai.3@osu.edu">jianzhu</maintainer>
+
+  <license>GPLv3</license>
+
+  <url type="website">https://github.com/JzHuai0108</url>
+
+  <author email="huai.3@osu.edu">Jianzhu Huai</author>
+
+  <!-- Dependencies which this package needs to build itself. -->
+  <buildtool_depend>catkin</buildtool_depend>
+
+  <!-- Dependencies needed to compile this package. -->
+  <build_depend>message_generation</build_depend>
+  <build_depend>std_msgs</build_depend>
+  <build_depend>sensor_msgs</build_depend>
+ 
+  <!-- Dependencies needed after this package is compiled. -->
+  <run_depend>message_runtime</run_depend>
+  <run_depend>sensor_msgs</run_depend>
+  <run_depend>std_msgs</run_depend>
+
+  <export>
+
+  </export>
+</package>

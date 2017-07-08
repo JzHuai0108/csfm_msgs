@@ -1,0 +1,11 @@
+float64 width
+float64 height
+float64 fx
+float64 fy
+float64 cx
+float64 cy
+float64 k1
+float64 k2
+float64 p1
+float64 p2
+float64 k3
