@@ -8,8 +8,6 @@
 
   <license>GPLv3</license>
 
-  <url type="website">https://github.com/JzHuai0108</url>
-
   <author email="huai.3@osu.edu">Jianzhu Huai</author>
 
   <!-- Dependencies which this package needs to build itself. -->
@@ -25,7 +23,4 @@
   <run_depend>sensor_msgs</run_depend>
   <run_depend>std_msgs</run_depend>
 
-  <export>
-
-  </export>
 </package>

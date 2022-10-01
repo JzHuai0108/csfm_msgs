@@ -20,7 +20,7 @@ create a ROS workspace, e.g., $HOME/catkin_ws, following ROS tutorial online.
         git clone https://JzHuai0108@bitbucket.org/JzHuai0108/csfm_msgs.git
         cd
         cd catkin_ws
-        catkin_make -DCMAKE_BUILD_TYPE=Release --pkg csfm_msgs ..
+        catkin build -DCMAKE_BUILD_TYPE=Release --pkg csfm_msgs ..
 
 
 * Dependencies

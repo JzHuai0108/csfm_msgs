@@ -11,6 +11,7 @@ add_message_files(
   AddMapPoint.msg
   AddKeyFrame.msg
   AddKeyFrameAndImuData.msg
+  QueryKeyframe.msg
 )
 
 generate_messages(
