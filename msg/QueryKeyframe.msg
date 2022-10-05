@@ -1,10 +1,9 @@
-# Information of a keyFrame
-                                                                                                                                                                                        
-
-uint32 mapID
-uint32 frameID
-uint32 kfID
-cvCameraModel camParams
-float64[7] Tw2cdata # qxyzw, txyz
-AddMapPoint[] mapPoints
-sensor_msgs/Image img # Image, optional
+# Information of a keyframe for querying the loop closure database.
+# Only one image frame is used for efficiency.
+                                                                                                                                                                                
+std_msgs/Header header
+geometry_msgs/PoseWithCovariance T_WB
+Frame query
+NeighborConstraint[] odometryConstraintList
+int32[] keypointIndexForLandmarkList
+geometry_msgs/Quaternion[] landmarkPositionList
