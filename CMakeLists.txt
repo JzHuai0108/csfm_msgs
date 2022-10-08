@@ -11,7 +11,10 @@ add_message_files(
   AddMapPoint.msg
   AddKeyFrame.msg
   AddKeyFrameAndImuData.msg
-  QueryKeyframe.msg
+  Camera.msg
+  Frame.msg
+  NeighborConstraint.msg
+  QueryMultiFrame.msg
 )
 
 generate_messages(

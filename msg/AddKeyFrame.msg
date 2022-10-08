@@ -1,5 +1,4 @@
 # Information of a keyFrame
-                                                                                                                                                                                        
 
 uint32 mapID
 uint32 frameID
